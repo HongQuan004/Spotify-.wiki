@@ -1,4 +1,5 @@
 Welcome to the Spotify- wiki!
+
 **1. Định nghĩa**
 Tài liệu phần mềm là một bộ sưu tập các văn bản và thông tin được soạn thảo để mô tả, hướng dẫn, và quản lý các khía cạnh khác nhau của quá trình phát triển phần mềm. Nó bao gồm nhiều loại tài liệu, từ yêu cầu ban đầu đến hướng dẫn sử dụng cuối cùng. Tài liệu này không chỉ cung cấp thông tin cho các lập trình viên mà còn cho các bên liên quan khác như quản lý, người dùng cuối, và các bộ phận kiểm thử.
 
